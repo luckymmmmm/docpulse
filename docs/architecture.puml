@@ -1,0 +1,18 @@
+@startuml
+title DocPulse architecture
+actor User
+package app {
+  [main.py\nStreamlit UI] as UI
+  [parser.py] as Parser
+  [topic_analyzer.py] as Analyzer
+  [report.py] as Report
+}
+[python-docx / pypdf] as Libs
+User --> UI : upload, edit terms
+UI --> Parser : bytes, filename
+Parser --> Libs
+UI --> Analyzer : Document, terms
+UI --> Report : Document, Analysis
+Analyzer ..> Parser : data model
+Report --> User : Markdown / JSON
+@enduml

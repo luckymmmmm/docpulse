@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+*_report.md
+*_report.json
+!examples/*
+.DS_Store

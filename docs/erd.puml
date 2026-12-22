@@ -1,0 +1,29 @@
+@startuml
+' Logical in-memory model; DocPulse has no database.
+hide circle
+entity Document {
+  filename : str
+  title : str
+  figures : int
+  tables : int
+  citations : int
+  warnings : list
+}
+entity Section {
+  title : str
+  level : int
+  text : str
+}
+entity Analysis {
+  terms : list
+  counts : matrix
+  density : matrix
+  shares : list
+  totals : dict
+  missing : list
+  coverage_percent : float
+  observations : list
+}
+Document ||--|{ Section : contains
+Document ||--o{ Analysis : analyzed as
+@enduml

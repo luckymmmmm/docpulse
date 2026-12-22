@@ -1,0 +1,13 @@
+Topic: Ethics of Artificial Intelligence in Healthcare
+
+1. Introduction
+Artificial intelligence now helps doctors read images and rank patients by risk. These tools raise questions about responsibility and fairness in healthcare.
+
+2. Benefits
+Algorithms can notice patterns that a tired clinician misses. Faster screening means that patients receive treatment earlier, and staff can spend more time on conversations that software cannot replace (Garcia, 2023).
+
+3. Risks
+Training data may underrepresent some groups, so errors fall unevenly. When a recommendation is wrong, it is unclear whether the developer, the hospital or the doctor is responsible.
+
+4. Conclusion
+Healthcare providers should test intelligence systems on local patients and keep a human accountable for each decision.

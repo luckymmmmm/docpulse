@@ -1,0 +1,20 @@
+@startuml
+actor User
+participant "main.py" as UI
+participant "parser.py" as P
+participant "topic_analyzer.py" as A
+participant "report.py" as R
+User -> UI : upload a document
+UI -> P : parse_document(data, name)
+alt unreadable or scanned
+  P --> UI : ParseError
+  UI --> User : error message
+else readable
+  P --> UI : Document
+  UI -> A : analyze(document, terms)
+  A --> UI : Analysis
+  UI -> R : build_report(...)
+  R --> UI : report
+  UI --> User : metrics, charts, downloads
+end
+@enduml
