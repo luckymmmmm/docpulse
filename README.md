@@ -16,8 +16,8 @@ DocPulse is a Streamlit app for reports, essays, theses, lab reports and explana
 
 ## 🖼 Screenshots
 
-![Overview](docs/assets/overview.svg)
-![Coverage heatmap](docs/assets/heatmap.svg)
+![Overview](docs/assets/overview.png)
+![Coverage heatmap](docs/assets/heatmap.png)
 
 ## ✨ Features
 
