@@ -32,7 +32,7 @@ DocPulse is a Streamlit app for reports, essays, theses, lab reports and explana
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/docpulse.git
+git clone https://github.com/luckymmmmm/docpulse.git
 cd docpulse
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
