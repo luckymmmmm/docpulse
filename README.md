@@ -4,7 +4,6 @@
 
 **Is your paper balanced, and does it really cover its topic?**
 
-[![CI](https://github.com/YOUR_USERNAME/docpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/docpulse/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
